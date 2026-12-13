@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="115" viewBox="0 0 500 115" fill="none" role="img" aria-labelledby="descId">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="140" viewBox="0 0 500 140" fill="none" role="img" aria-labelledby="descId">
         <title id="titleId" />
         <desc id="descId" />
         <style>
@@ -103,9 +103,11 @@
           <rect x="0" y="0" width="450" height="8" fill="white" rx="5" />
         </mask>
         
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="380.3" height="8" fill="#70D6FF" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="260.03" height="8" fill="#70D6FF" />
       
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="380.3" y="0" width="69.7" height="8" fill="#38BDF8" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="260.03" y="0" width="129.21" height="8" fill="#38BDF8" />
+      
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="389.24" y="0" width="60.76" height="8" fill="#1F74B8" />
       
       
     <g transform="translate(0, 25)">
@@ -113,14 +115,21 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#70D6FF" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        HTML 84.51%
+        TypeScript 57.78%
+      </text>
+    </g>
+  </g><g transform="translate(0, 25)">
+    <g class="stagger" style="animation-delay: 600ms">
+      <circle cx="5" cy="6" r="5" fill="#38BDF8" />
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        JavaScript 28.71%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#38BDF8" />
+      <circle cx="5" cy="6" r="5" fill="#1F74B8" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        JavaScript 15.49%
+        HTML 13.50%
       </text>
     </g>
   </g></g>
