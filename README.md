@@ -20,15 +20,15 @@
   <img src="assets/generated/snake.svg" alt="An azure snake exploring my GitHub contributions" width="100%">
 </p>
 
-<h3 align="center">A world in pixels</h3>
+<h3 align="center">Galaxy</h3>
 
 <p align="center">
-  <a href="https://github.com/Erzhan-mul/pixel-world"><img src="assets/azure-night-stars.gif" alt="Azure Night — blue pixel mountains and a moonlit lake with falling stars" width="100%"></a>
+  <a href="https://github.com/Erzhan-mul/pixel-world"><img src="assets/galaxy-orbital.webp" alt="Galaxy — an icy blue black hole with drifting starlight" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Erzhan-mul/pixel-world"><strong>Explore Pixel World →</strong></a><br>
-  <sub>A tiny website with a living pixel room, a moving name, and a blue-hour mood.</sub>
+  <a href="https://github.com/Erzhan-mul/pixel-world"><strong>Explore Galaxy →</strong></a><br>
+  <sub>A blue-hour orbit through code and side projects.</sub>
 </p>
 
 <p align="center">
@@ -36,5 +36,5 @@
   &nbsp;
   <a href="https://www.instagram.com/erzhan_muldash/"><img src="assets/badge-instagram.svg" alt="Instagram" height="38"></a>
   &nbsp;
-  <a href="https://github.com/Erzhan-mul/pixel-world"><img src="assets/badge-pixel-world.svg" alt="Pixel World" height="38"></a>
+  <a href="https://github.com/Erzhan-mul/pixel-world"><img src="assets/badge-galaxy.svg" alt="Galaxy" height="38"></a>
 </p>
