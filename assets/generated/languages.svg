@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="140" viewBox="0 0 500 140" fill="none" role="img" aria-labelledby="descId">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="165" viewBox="0 0 500 165" fill="none" role="img" aria-labelledby="descId">
         <title id="titleId" />
         <desc id="descId" />
         <style>
@@ -103,13 +103,15 @@
           <rect x="0" y="0" width="450" height="8" fill="white" rx="5" />
         </mask>
         
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="258.86" height="8" fill="#70D6FF" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="220.98" height="8" fill="#70D6FF" />
       
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="258.86" y="0" width="178.64" height="8" fill="#38BDF8" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="220.98" y="0" width="212.96" height="8" fill="#38BDF8" />
       
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="437.5" y="0" width="12.1" height="8" fill="#1F74B8" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="433.94" y="0" width="12.98" height="8" fill="#1F74B8" />
       
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="449.6" y="0" width="10.4" height="8" fill="#B2EDFF" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="446.92" y="0" width="12.77" height="8" fill="#B2EDFF" />
+      
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="449.69" y="0" width="10.32" height="8" fill="#4093EB" />
       
       
     <g transform="translate(0, 25)">
@@ -117,28 +119,35 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#70D6FF" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        JavaScript 57.52%
+        TypeScript 49.11%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#38BDF8" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        TypeScript 39.70%
+        JavaScript 47.32%
+      </text>
+    </g>
+  </g><g transform="translate(0, 50)">
+    <g class="stagger" style="animation-delay: 750ms">
+      <circle cx="5" cy="6" r="5" fill="#1F74B8" />
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">
+        HTML 2.88%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#1F74B8" />
+      <circle cx="5" cy="6" r="5" fill="#B2EDFF" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        HTML 2.69%
+        CSS 0.61%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#B2EDFF" />
+      <circle cx="5" cy="6" r="5" fill="#4093EB" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Dockerfile 0.09%
+        Dockerfile 0.07%
       </text>
     </g>
   </g></g>
