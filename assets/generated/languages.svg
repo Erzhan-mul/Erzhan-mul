@@ -103,15 +103,15 @@
           <rect x="0" y="0" width="450" height="8" fill="white" rx="5" />
         </mask>
         
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="220.98" height="8" fill="#70D6FF" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="232.23" height="8" fill="#70D6FF" />
       
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="220.98" y="0" width="212.96" height="8" fill="#38BDF8" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="232.23" y="0" width="201" height="8" fill="#38BDF8" />
       
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="433.94" y="0" width="12.98" height="8" fill="#1F74B8" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="433.23" y="0" width="13.25" height="8" fill="#1F74B8" />
       
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="446.92" y="0" width="12.77" height="8" fill="#B2EDFF" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="446.48" y="0" width="13.22" height="8" fill="#B2EDFF" />
       
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="449.69" y="0" width="10.32" height="8" fill="#4093EB" />
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="449.70000000000005" y="0" width="10.3" height="8" fill="#4093EB" />
       
       
     <g transform="translate(0, 25)">
@@ -119,28 +119,28 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#70D6FF" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        TypeScript 49.11%
+        TypeScript 51.61%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#38BDF8" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        JavaScript 47.32%
+        JavaScript 44.67%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#1F74B8" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        HTML 2.88%
+        HTML 2.95%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#B2EDFF" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        CSS 0.61%
+        CSS 0.72%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
